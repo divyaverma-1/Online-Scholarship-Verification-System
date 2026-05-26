@@ -50,3 +50,4 @@ public class Application {
         REJECTED_BY_ADMIN
     }
 }
+
